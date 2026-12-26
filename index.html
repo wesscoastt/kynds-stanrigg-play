@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <meta name="theme-color" content="#0a0908">
-<title>Kynds: Stanrigg (Pre-alpha 1.20.0)</title>
+<title>Kynds: Stanrigg (Pre-alpha 1.21.0)</title>
 <meta name="claude:search" content="A pre-alpha build of an open-world fantasy role-playing game played in the browser, in third person. You walk, ride, swim, fight and talk in a countryside of woods, rivers and villages. Keyboard and mouse, controller or touch.">
 <link rel="icon" type="image/png" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="manifest" href="./manifest.webmanifest">
 <style>
@@ -22,14 +22,14 @@ html,body{overscroll-behavior:none;background:#0a0908;height:100%;margin:0;overf
 <body>
 <main id="start">
 <h1>Kynds: Stanrigg</h1>
-<p><b>Pre-alpha 1.20.0.</b> Most of the world isn't built yet. Pick where to begin. The first load can take a minute or two. It's best on a computer with a keyboard and mouse or a controller.</p>
+<p><b>Pre-alpha 1.21.0.</b> Most of the world isn't built yet. Pick where to begin. The first load can take a minute or two. It's best on a computer with a keyboard and mouse or a controller.</p>
 <div><button data-at="">Start a new game<small>The title screen, then the village</small></button><button data-at="tamsel_1_1:-15,-37">The cave<small>Under Toot Hill. Bring a torch: press T, or RB and the left stick</small></button><button data-at="tamsel_1_1:80,-30">The hills<small>Open country and steep slopes</small></button><button data-at="tamsel_3_2:90,15">The river<small>A stone bridge, and deep water to swim in</small></button><button data-at="tamsel_5_1:60,-20">The oak wood<small>Old trees and dead leaves</small></button></div>
 </main>
 <script type="module">
 for (const b of document.querySelectorAll('#start button')) b.addEventListener('click', () => {
   if (b.dataset.at) globalThis.kyndsStart = { autostart: true, at: b.dataset.at };
   document.getElementById('start').remove();
-  import('./assets/index-m9ztiKvy.js');
+  import('./assets/index-4CJ0RLEw.js');
 });
 document.querySelector('#start button').focus();
 </script>
